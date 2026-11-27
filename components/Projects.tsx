@@ -32,11 +32,11 @@ const projectData: Project[] = [
         badge: "Game"
     },
     {
-        title: "FitTrack Mobile",
-        desc: "A cross-platform fitness tracking app built with React Native. Features workout logging, personal records tracking, progress charts, and a social feed to share milestones with friends. Integrates with Apple Health and Google Fit APIs.",
-        img: "/images/project_mobile.webp",
-        tags: ["React Native", "Expo", "Firebase", "Swift"],
-        github: "https://github.com/yourhandle",
+        title: "AutoClip AI",
+        desc: "AutoClip AI is an end-to-end desktop & web application that automatically transforms lengthy videos and live streams into 5 to 10 viral highlight short videos in 9:16 vertical format (YouTube Shorts, TikTok, Instagram Reels) featuring word-by-word highlighted subtitles (Alex Hormozi & MrBeast style) and exported as ready-to-publish MP4 files.",
+        img: "/images/autoclip-thumb.webp",
+        tags: ["Python", "FastAPI", "Uvicorn", "FFmpeg", "FFprobe", "OpenCV", "faster-whisper"],
+        github: "https://github.com/umeshpalsingh/autoclip-ai",
         live: "#",
         badge: "Mobile"
     },
